@@ -42,6 +42,7 @@ weather-etl-pipeline/
 │   └── pipeline.log      # created at runtime (git ignored)
 ├── tests/
 │   └── test_transform.py
+├── pytest.ini
 ├── .env.example
 ├── .gitignore
 ├── Dockerfile
